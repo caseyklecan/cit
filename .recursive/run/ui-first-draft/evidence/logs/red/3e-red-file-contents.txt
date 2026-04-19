@@ -1,0 +1,15 @@
+      6|  LARGE_FILE_THRESHOLD_BYTES,
+      7|  readFile,
+
+Caused by: Error: Failed to load url ./file-contents (resolved id: ./file-contents) in /Users/caseyklecan/Development/cit/.worktrees/ui-first-draft/src/lib/file-contents.test.ts. Does the file exist?
+ ❯ loadAndTransform node_modules/.pnpm/vite@7.3.2_@types+node@22.19.17_jiti@2.6.1_lightningcss@1.32.0_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:22663:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  24 passed (24)
+   Start at  21:27:43
+   Duration  238ms (transform 73ms, setup 0ms, collect 71ms, tests 40ms, environment 0ms, prepare 138ms)
+
+ ELIFECYCLE  Test failed. See above for more details.

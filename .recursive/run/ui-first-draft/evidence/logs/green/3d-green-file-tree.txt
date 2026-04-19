@@ -1,0 +1,10 @@
+
+ ✓ src/lib/repos-root.test.ts (8 tests) 2ms
+ ✓ src/lib/repo-discovery.test.ts (8 tests) 15ms
+ ✓ src/lib/file-tree.test.ts (8 tests) 22ms
+
+ Test Files  3 passed (3)
+      Tests  24 passed (24)
+   Start at  21:26:46
+   Duration  227ms (transform 39ms, setup 0ms, collect 61ms, tests 39ms, environment 0ms, prepare 91ms)
+

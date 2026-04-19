@@ -1,0 +1,14 @@
+
+> cit@ test /Users/caseyklecan/Development/cit/.worktrees/ui-first-draft
+> vitest run
+
+
+ RUN  v3.2.4 /Users/caseyklecan/Development/cit/.worktrees/ui-first-draft
+
+ ✓ src/lib/repos-root.test.ts (8 tests) 2ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  21:22:04
+   Duration  218ms (transform 17ms, setup 0ms, collect 14ms, tests 2ms, environment 0ms, prepare 38ms)
+

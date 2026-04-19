@@ -1,0 +1,15 @@
+      7| 
+      8| let scratchDir: string;
+
+Caused by: Error: Failed to load url ./repo-discovery (resolved id: ./repo-discovery) in /Users/caseyklecan/Development/cit/.worktrees/ui-first-draft/src/lib/repo-discovery.test.ts. Does the file exist?
+ ❯ loadAndTransform node_modules/.pnpm/vite@7.3.2_@types+node@22.19.17_jiti@2.6.1_lightningcss@1.32.0_tsx@4.21.0/node_modules/vite/dist/node/chunks/config.js:22663:33
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 1 passed (2)
+      Tests  8 passed (8)
+   Start at  21:24:49
+   Duration  287ms (transform 32ms, setup 0ms, collect 17ms, tests 2ms, environment 0ms, prepare 77ms)
+
+ ELIFECYCLE  Test failed. See above for more details.
