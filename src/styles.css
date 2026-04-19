@@ -7,114 +7,140 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --sea-ink: #173a40;
-  --sea-ink-soft: #416166;
-  --lagoon: #4fb8b2;
-  --lagoon-deep: #328f97;
-  --palm: #2f6a4a;
-  --sand: #e7f0e8;
-  --foam: #f3faf5;
-  --surface: rgba(255, 255, 255, 0.74);
-  --surface-strong: rgba(255, 255, 255, 0.9);
-  --line: rgba(23, 58, 64, 0.14);
-  --inset-glint: rgba(255, 255, 255, 0.82);
-  --kicker: rgba(47, 106, 74, 0.9);
-  --bg-base: #e7f3ec;
-  --header-bg: rgba(251, 255, 248, 0.84);
-  --chip-bg: rgba(255, 255, 255, 0.8);
-  --chip-line: rgba(47, 106, 74, 0.18);
-  --link-bg-hover: rgba(255, 255, 255, 0.9);
-  --hero-a: rgba(79, 184, 178, 0.36);
-  --hero-b: rgba(47, 106, 74, 0.2);
+  /* ── Pink / Purple / Green palette (light) ─────────────────────── */
+  /* Greens — moss/forest family; primary "calm organic" hue */
+  --moss: #264c39;           /* deep forest (primary text accents, headings) */
+  --moss-soft: #567263;      /* muted sage (secondary text) */
+  --sage: #8eb69f;            /* accent green (badges, active states) */
 
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.141 0.005 285.823);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.141 0.005 285.823);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.141 0.005 285.823);
-  --primary: oklch(0.21 0.006 285.885);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.967 0.001 286.375);
-  --secondary-foreground: oklch(0.21 0.006 285.885);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.21 0.006 285.885);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.871 0.006 286.286);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
+  /* Purples — plum/orchid family; primary "sophisticated" hue */
+  --plum: #2e1f3f;            /* deep plum (foreground ink) */
+  --plum-soft: #55435f;       /* soft plum (secondary ink) */
+  --orchid: #7a4fa3;          /* mid orchid (links, primary actions) */
+  --orchid-soft: #a884c3;     /* soft orchid (hover, subtle accents) */
+
+  /* Pinks — blush/rose family; accent hue */
+  --blush: #c5709a;            /* muted blush (accents, highlights) */
+  --rose: #eccfd9;             /* pale rose (soft surfaces) */
+
+  /* Warm cream backgrounds */
+  --cream: #faf5f0;            /* primary bg */
+  --cream-soft: #f1e9de;       /* alt surface */
+  --cream-hot: #fffdf9;        /* very top of gradient */
+
+  /* Utility tokens used by existing classes */
+  --surface: rgba(255, 253, 249, 0.78);
+  --surface-strong: rgba(255, 253, 249, 0.92);
+  --line: rgba(46, 31, 63, 0.14);
+  --inset-glint: rgba(255, 255, 255, 0.82);
+  --kicker: rgba(122, 79, 163, 0.85);
+  --bg-base: #f7ece0;
+  --header-bg: rgba(250, 245, 240, 0.85);
+  --chip-bg: rgba(255, 253, 249, 0.82);
+  --chip-line: rgba(122, 79, 163, 0.22);
+  --link-bg-hover: rgba(250, 245, 240, 0.9);
+  --hero-a: rgba(197, 112, 154, 0.28);    /* blush wash */
+  --hero-b: rgba(142, 182, 159, 0.22);    /* sage wash */
+
+  /* ── shadcn tokens re-mapped to the palette ──────────────────── */
+  --background: oklch(0.971 0.011 74);      /* cream */
+  --foreground: oklch(0.22 0.055 310);      /* plum */
+  --card: oklch(0.985 0.008 74);
+  --card-foreground: oklch(0.22 0.055 310);
+  --popover: oklch(0.985 0.008 74);
+  --popover-foreground: oklch(0.22 0.055 310);
+  --primary: oklch(0.39 0.075 155);         /* moss */
+  --primary-foreground: oklch(0.971 0.011 74);
+  --secondary: oklch(0.93 0.035 340);       /* rose */
+  --secondary-foreground: oklch(0.27 0.08 315);
+  --muted: oklch(0.93 0.018 74);            /* cream-soft */
+  --muted-foreground: oklch(0.47 0.05 312);
+  --accent: oklch(0.64 0.12 345);           /* blush */
+  --accent-foreground: oklch(0.98 0.01 74);
+  --destructive: oklch(0.58 0.22 27);
+  --destructive-foreground: oklch(0.98 0.01 74);
+  --border: oklch(0.88 0.02 320);
+  --input: oklch(0.90 0.018 320);
+  --ring: oklch(0.55 0.14 305);             /* orchid */
+  --chart-1: oklch(0.55 0.14 305);          /* orchid */
+  --chart-2: oklch(0.66 0.12 160);          /* sage */
+  --chart-3: oklch(0.64 0.12 345);          /* blush */
+  --chart-4: oklch(0.39 0.075 155);         /* moss */
+  --chart-5: oklch(0.75 0.09 340);          /* soft blush */
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-primary: oklch(0.21 0.006 285.885);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.21 0.006 285.885);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.871 0.006 286.286);
+  --sidebar: oklch(0.95 0.012 74);
+  --sidebar-foreground: oklch(0.27 0.065 312);
+  --sidebar-primary: oklch(0.55 0.14 305);  /* orchid */
+  --sidebar-primary-foreground: oklch(0.98 0.01 74);
+  --sidebar-accent: oklch(0.92 0.03 340);   /* rose */
+  --sidebar-accent-foreground: oklch(0.27 0.08 315);
+  --sidebar-border: oklch(0.87 0.025 320);
+  --sidebar-ring: oklch(0.55 0.14 305);
 }
 
 .dark {
-  --sea-ink: #d7ece8;
-  --sea-ink-soft: #afcdc8;
-  --lagoon: #60d7cf;
-  --lagoon-deep: #8de5db;
-  --palm: #6ec89a;
-  --sand: #0f1a1e;
-  --foam: #101d22;
-  --surface: rgba(16, 30, 34, 0.8);
-  --surface-strong: rgba(15, 27, 31, 0.92);
-  --line: rgba(141, 229, 219, 0.18);
-  --inset-glint: rgba(194, 247, 238, 0.14);
-  --kicker: #b8efe5;
-  --bg-base: #0a1418;
-  --header-bg: rgba(10, 20, 24, 0.8);
-  --chip-bg: rgba(13, 28, 32, 0.9);
-  --chip-line: rgba(141, 229, 219, 0.24);
-  --link-bg-hover: rgba(24, 44, 49, 0.8);
-  --hero-a: rgba(96, 215, 207, 0.18);
-  --hero-b: rgba(110, 200, 154, 0.12);
+  /* ── Dark mode palette ─────────────────────────────────────────── */
+  --moss: #c4e0cf;            /* light sage (foreground accents) */
+  --moss-soft: #9ab8a7;
+  --sage: #6d9783;
 
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.141 0.005 285.823);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.141 0.005 285.823);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.21 0.006 285.885);
-  --secondary: oklch(0.274 0.006 286.033);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.274 0.006 286.033);
-  --input: oklch(0.274 0.006 286.033);
-  --ring: oklch(0.442 0.017 285.786);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.274 0.006 286.033);
-  --sidebar-ring: oklch(0.442 0.017 285.786);
+  --plum: #f0e6f5;            /* light plum (foreground ink) */
+  --plum-soft: #c6b6d1;
+  --orchid: #b98dd7;
+  --orchid-soft: #8a60a8;
+
+  --blush: #e39eb8;
+  --rose: #5a2f48;
+
+  --cream: #1a1022;           /* deep plum-black (primary bg) */
+  --cream-soft: #26182f;
+  --cream-hot: #130a1c;
+
+  --surface: rgba(26, 16, 34, 0.82);
+  --surface-strong: rgba(26, 16, 34, 0.95);
+  --line: rgba(240, 230, 245, 0.14);
+  --inset-glint: rgba(240, 230, 245, 0.08);
+  --kicker: #c6a0e0;
+  --bg-base: #0f0619;
+  --header-bg: rgba(20, 12, 28, 0.82);
+  --chip-bg: rgba(32, 20, 42, 0.85);
+  --chip-line: rgba(185, 141, 215, 0.28);
+  --link-bg-hover: rgba(40, 26, 52, 0.8);
+  --hero-a: rgba(185, 141, 215, 0.22);
+  --hero-b: rgba(109, 151, 131, 0.18);
+
+  --background: oklch(0.17 0.03 310);       /* deep plum-black */
+  --foreground: oklch(0.96 0.01 340);       /* warm off-white */
+  --card: oklch(0.20 0.035 310);
+  --card-foreground: oklch(0.96 0.01 340);
+  --popover: oklch(0.20 0.035 310);
+  --popover-foreground: oklch(0.96 0.01 340);
+  --primary: oklch(0.82 0.07 155);          /* light sage */
+  --primary-foreground: oklch(0.17 0.03 310);
+  --secondary: oklch(0.32 0.07 340);        /* muted rose */
+  --secondary-foreground: oklch(0.95 0.02 340);
+  --muted: oklch(0.28 0.03 310);
+  --muted-foreground: oklch(0.72 0.04 312);
+  --accent: oklch(0.70 0.14 345);           /* bright blush */
+  --accent-foreground: oklch(0.17 0.03 310);
+  --destructive: oklch(0.50 0.18 27);
+  --destructive-foreground: oklch(0.95 0.02 27);
+  --border: oklch(0.30 0.035 310);
+  --input: oklch(0.32 0.035 310);
+  --ring: oklch(0.68 0.14 305);             /* bright orchid */
+  --chart-1: oklch(0.68 0.14 305);
+  --chart-2: oklch(0.74 0.12 160);
+  --chart-3: oklch(0.70 0.14 345);
+  --chart-4: oklch(0.55 0.10 155);
+  --chart-5: oklch(0.80 0.09 340);
+  --sidebar: oklch(0.21 0.04 310);
+  --sidebar-foreground: oklch(0.93 0.015 340);
+  --sidebar-primary: oklch(0.68 0.14 305);
+  --sidebar-primary-foreground: oklch(0.17 0.03 310);
+  --sidebar-accent: oklch(0.30 0.06 340);
+  --sidebar-accent-foreground: oklch(0.95 0.02 340);
+  --sidebar-border: oklch(0.30 0.035 310);
+  --sidebar-ring: oklch(0.68 0.14 305);
 }
 
 @theme inline {
@@ -165,14 +191,14 @@ body,
 
 body {
   margin: 0;
-  color: var(--sea-ink);
+  color: var(--plum);
   font-family: var(--font-sans);
   background-color: var(--bg-base);
   background:
     radial-gradient(1100px 620px at -8% -10%, var(--hero-a), transparent 58%),
     radial-gradient(1050px 620px at 112% -12%, var(--hero-b), transparent 62%),
-    radial-gradient(720px 380px at 50% 115%, rgba(79, 184, 178, 0.1), transparent 68%),
-    linear-gradient(180deg, color-mix(in oklab, var(--sand) 68%, white) 0%, var(--foam) 44%, var(--bg-base) 100%);
+    radial-gradient(720px 380px at 50% 115%, rgba(197, 112, 154, 0.1), transparent 68%),
+    linear-gradient(180deg, var(--cream-hot) 0%, var(--cream) 44%, var(--bg-base) 100%);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -184,11 +210,11 @@ body::before {
   inset: 0;
   pointer-events: none;
   z-index: -1;
-  opacity: 0.28;
+  opacity: 0.3;
   background:
-    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.8), transparent 34%),
-    radial-gradient(circle at 78% 26%, rgba(79, 184, 178, 0.2), transparent 42%),
-    radial-gradient(circle at 42% 82%, rgba(47, 106, 74, 0.14), transparent 36%);
+    radial-gradient(circle at 20% 15%, rgba(255, 253, 249, 0.8), transparent 34%),
+    radial-gradient(circle at 78% 26%, rgba(197, 112, 154, 0.18), transparent 42%),
+    radial-gradient(circle at 42% 82%, rgba(142, 182, 159, 0.14), transparent 36%);
 }
 
 body::after {
@@ -197,23 +223,23 @@ body::after {
   inset: 0;
   pointer-events: none;
   z-index: -1;
-  opacity: 0.14;
+  opacity: 0.12;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(122, 79, 163, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(122, 79, 163, 0.05) 1px, transparent 1px);
   background-size: 28px 28px;
   mask-image: radial-gradient(circle at 50% 30%, black, transparent 78%);
 }
 
 a {
-  color: var(--lagoon-deep);
-  text-decoration-color: rgba(50, 143, 151, 0.4);
+  color: var(--orchid);
+  text-decoration-color: rgba(122, 79, 163, 0.4);
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
 
 a:hover {
-  color: #246f76;
+  color: var(--blush);
 }
 
 code {
@@ -236,8 +262,8 @@ pre code {
 .prose pre {
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: #1d2e45;
-  color: #e8efff;
+  background: #1d1425;
+  color: #f0e6f5;
 }
 
 .page-wrap {
@@ -247,6 +273,7 @@ pre code {
 
 .display-title {
   font-family: 'Fraunces', Georgia, serif;
+  color: var(--plum);
 }
 
 .island-shell {
@@ -254,8 +281,8 @@ pre code {
   background: linear-gradient(165deg, var(--surface-strong), var(--surface));
   box-shadow:
     0 1px 0 var(--inset-glint) inset,
-    0 22px 44px rgba(30, 90, 72, 0.1),
-    0 6px 18px rgba(23, 58, 64, 0.08);
+    0 22px 44px rgba(46, 31, 63, 0.1),
+    0 6px 18px rgba(46, 31, 63, 0.08);
   backdrop-filter: blur(4px);
 }
 
@@ -263,13 +290,13 @@ pre code {
   background: linear-gradient(165deg, color-mix(in oklab, var(--surface-strong) 93%, white 7%), var(--surface));
   box-shadow:
     0 1px 0 var(--inset-glint) inset,
-    0 18px 34px rgba(30, 90, 72, 0.1),
-    0 4px 14px rgba(23, 58, 64, 0.06);
+    0 18px 34px rgba(46, 31, 63, 0.1),
+    0 4px 14px rgba(46, 31, 63, 0.06);
 }
 
 .feature-card:hover {
   transform: translateY(-2px);
-  border-color: color-mix(in oklab, var(--lagoon-deep) 35%, var(--line));
+  border-color: color-mix(in oklab, var(--orchid) 35%, var(--line));
 }
 
 button,
@@ -290,7 +317,7 @@ a {
 .nav-link {
   position: relative;
   text-decoration: none;
-  color: var(--sea-ink-soft);
+  color: var(--plum-soft);
 }
 
 .nav-link::after {
@@ -302,13 +329,13 @@ a {
   height: 2px;
   transform: scaleX(0);
   transform-origin: left;
-  background: linear-gradient(90deg, var(--lagoon), #7ed3bf);
+  background: linear-gradient(90deg, var(--orchid), var(--blush));
   transition: transform 170ms ease;
 }
 
 .nav-link:hover,
 .nav-link.is-active {
-  color: var(--sea-ink);
+  color: var(--plum);
 }
 
 .nav-link:hover::after,
@@ -344,4 +371,14 @@ a {
     background-color: var(--background);
     color: var(--foreground);
   }
+}
+
+/* Shiki dual-theme: apply the dark colors when the .dark class is active */
+.dark .shiki,
+.dark .shiki span {
+  color: var(--shiki-dark) !important;
+  background-color: var(--shiki-dark-bg) !important;
+  font-style: var(--shiki-dark-font-style) !important;
+  font-weight: var(--shiki-dark-font-weight) !important;
+  text-decoration: var(--shiki-dark-text-decoration) !important;
 }

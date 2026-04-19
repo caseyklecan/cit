@@ -1,0 +1,12 @@
+ RUN  v3.2.4 /Users/caseyklecan/Development/cit/.worktrees/ui-first-draft
+
+ ✓ src/lib/repos-root.test.ts (8 tests) 2ms
+ ✓ src/lib/repo-discovery.test.ts (8 tests) 16ms
+ ✓ src/lib/file-contents.test.ts (8 tests) 10ms
+ ✓ src/lib/file-tree.test.ts (8 tests) 23ms
+
+ Test Files  4 passed (4)
+      Tests  32 passed (32)
+   Start at  21:35:40
+   Duration  236ms (transform 78ms, setup 0ms, collect 108ms, tests 51ms, environment 0ms, prepare 154ms)
+

@@ -1,0 +1,10 @@
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 2 passed (3)
+      Tests  16 passed (16)
+   Start at  21:25:58
+   Duration  225ms (transform 51ms, setup 0ms, collect 43ms, tests 16ms, environment 0ms, prepare 99ms)
+
+ ELIFECYCLE  Test failed. See above for more details.
